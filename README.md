@@ -2,7 +2,8 @@
 
 [![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/your-username/your-repo/ci.yml)](https://github.com/your-username/your-repo/actions)
+[![PyPI version](https://badge.fury.io/py/shap.svg)](https://pypi.org/project/shap/)
+[![PyPI version](https://badge.fury.io/py/lime.svg)](https://pypi.org/project/lime/)
 
 An end-to-end machine learning pipeline for training, evaluating, and explaining models with a focus on interpretability and fairness. This project demonstrates explainable AI techniques on the Titanic dataset, utilizing advanced methods like SHAP and LIME to provide insights into model decisions.
 
